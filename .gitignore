@@ -1,0 +1,6 @@
+# Installer von Microsoft (zu gross fuer GitHub, ueber download-treiber.ps1 holen)
+Vocaluxe-Tools/Treiber/*.exe
+Vocaluxe-Tools/Vocaluxe-Tools.ini
+*.obj
+*.bak
+selbsttest.txt
