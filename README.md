@@ -4,6 +4,14 @@ Hilfsprogramm, das Vocaluxe vom USB-Stick startet und alles drumherum erledigt: 
 Lautsprecher (niedrige Latenz), Song-Ordner auf dem Stick eintragen, fehlende Laufzeitkomponenten installieren,
 SingStar-Funkmikros auf 2 Kanäle stellen. Ausführliche Anleitung: [Vocaluxe-Tools/ANLEITUNG.md](Vocaluxe-Tools/ANLEITUNG.md).
 
+> **Hinweis:** Dies ist ein inoffizielles, privates Projekt. Es steht in keiner Verbindung zum Vocaluxe-Projekt, zu Sony
+> (SingStar) oder zu Microsoft. „Vocaluxe“, „SingStar“ und „Microsoft“ sind Namen bzw. Marken der jeweiligen Inhaber und werden
+> hier nur beschreibend verwendet. Vocaluxe selbst ist nicht Teil dieses Repos, ebenso wenig Lieder (Songs).
+>
+> Die `Vocaluxe-Tools.exe` ist nicht digital signiert und fordert für die Treiber-Installation Administratorrechte an.
+> Windows SmartScreen oder Virenscanner können deshalb warnen. Wer der fertigen exe nicht traut, baut sie aus dem Quellcode selbst
+> (`quellcode\build.bat`).
+
 - `Vocaluxe-Tools/` – fertiges Programm (`Vocaluxe-Tools.exe`)
 - `Vocaluxe-Tools/Treiber/` – Microsoft-Installer (nicht im Repo, wegen der Größe): `download-treiber.ps1` ausführen
 - `quellcode/` – C++-Quellcode, bauen mit `build.bat` (Visual Studio 2019), Simulationstest mit `build.bat test`
@@ -45,3 +53,7 @@ Die SingStar-Mikros brauchen keinen eigenen Treiber, GStreamer und FFmpeg bringt
 Der SingStar-Funkempfänger liefert beide Mikros als Stereo-Signal (links = Mikro 1, rechts = Mikro 2). Steht das Gerät in Windows auf
 1 Kanal, funktioniert nur ein Mikro. Hier kreuzt du das Gerät an und stellst es mit einem Klick auf 2 Kanäle um, auf Wunsch
 zusammen mit dem Abschalten der Windows-Audioverbesserungen.
+
+## Lizenz
+
+MIT, siehe [LICENSE](LICENSE). Gilt für den Code in diesem Repo, nicht für Vocaluxe (GPL v3) und nicht für die Microsoft-Installer.
