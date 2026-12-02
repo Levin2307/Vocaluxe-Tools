@@ -1,8 +1,13 @@
 # Vocaluxe-Tools
 
-Hilfsprogramm, das Vocaluxe vom USB-Stick startet und alles drumherum erledigt: Mithören der Mikrofone über die
-Lautsprecher (niedrige Latenz), Song-Ordner auf dem Stick eintragen, fehlende Laufzeitkomponenten installieren,
-SingStar-Funkmikros auf 2 Kanäle stellen. Ausführliche Anleitung: [Vocaluxe-Tools/ANLEITUNG.md](Vocaluxe-Tools/ANLEITUNG.md).
+Hilfsprogramm, das Vocaluxe vom USB-Stick startet und alles drumherum erledigt:
+
+- **Mithören** der Mikrofone über die Lautsprecher (niedrige Latenz)
+- **Song-Ordner** auf dem Stick finden und in Vocaluxe eintragen (Laufwerksbuchstabe wird automatisch angepasst)
+- **Fehlende Laufzeitkomponenten** (Treiber) installieren
+- **SingStar-Funkmikros** auf 2 Kanäle stellen
+
+Ausführliche Anleitung: [Vocaluxe-Tools/ANLEITUNG.md](Vocaluxe-Tools/ANLEITUNG.md).
 
 > **Hinweis:** Dies ist ein inoffizielles, privates Projekt. Es steht in keiner Verbindung zum Vocaluxe-Projekt, zu Sony
 > (SingStar) oder zu Microsoft. „Vocaluxe“, „SingStar“ und „Microsoft“ sind Namen bzw. Marken der jeweiligen Inhaber und werden
